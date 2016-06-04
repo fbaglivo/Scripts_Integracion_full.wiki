@@ -1,0 +1,1 @@
+Bienvenidos a mi Repo! Acá voy subiendo algunos scripts de Matlab que fuí haciendo para procesar los registros de iEEG del paradigma de Integración. Los scripts están desordenados por ahora, pero a grandes rasgos filtran, segmentan, cambian la referencia, calcula los ERPs, S-ERPs y esta implementado el algoritmo para exploración de resultados de ERPs llamado FFS.
